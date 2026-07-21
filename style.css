@@ -1,0 +1,424 @@
+/* ============================= */
+/* Variables                     */
+/* ============================= */
+:root {
+  --bleu-principal: #1d3f91;
+  --bleu-fonce: #132d68;
+  --bleu-clair: #5c84e0;
+  --blanc: #ffffff;
+  --blanc-casse: #f6f8fc;
+  --gris-texte: #1f2430;
+
+  --radius-small: 6px;
+  --surface-soft: #e9effc;
+  --primary: var(--bleu-principal);
+}
+
+/* ============================= */
+/* Base                          */
+/* ============================= */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background-color: var(--blanc-casse);
+  color: var(--gris-texte);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  border-radius: var(--radius-small);
+}
+
+figure {
+  margin: 0;
+}
+
+figcaption,
+time,
+label {
+  color: var(--bleu-fonce);
+}
+
+h1,
+h2,
+h3 {
+  color: var(--bleu-fonce);
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  font-size: clamp(1.8rem, 3vw, 2.3rem);
+}
+
+h3 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  font-size: 1.8rem;
+}
+
+p {
+  line-height: 1.6;
+  font-size: 18px;
+}
+
+strong,
+time {
+  color: var(--primary);
+  font-weight: bold;
+}
+
+/* ============================= */
+/* Header                        */
+/* ============================= */
+header {
+  background-color: var(--bleu-principal);
+  color: var(--blanc);
+  padding: 30px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  color: var(--blanc);
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+header p {
+  margin: 10px 0 0;
+  font-size: 1.05rem;
+  color: #eaf1ff;
+}
+
+/* ============================= */
+/* Navigation principale         */
+/* ============================= */
+nav {
+  margin-top: 22px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+nav a {
+  color: var(--blanc);
+  text-decoration: none;
+  margin: 0 12px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #dbe7ff;
+  text-decoration: underline;
+}
+
+nav a[aria-current="page"] {
+  text-decoration: underline;
+  color: #eef4ff;
+}
+
+/* ============================= */
+/* Réseaux sociaux               */
+/* ============================= */
+.reseaux {
+  margin-top: 20px;
+}
+
+.lien-facebook {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  background-color: var(--blanc);
+  color: var(--bleu-principal);
+  border-radius: 50%;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.lien-facebook:hover {
+  background-color: #e6eeff;
+  color: var(--bleu-fonce);
+}
+
+/* ============================= */
+/* Main layout                   */
+/* ============================= */
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+section {
+  background-color: var(--blanc);
+  padding: 30px;
+  border-left: 6px solid var(--bleu-principal);
+  border-radius: 8px;
+}
+
+section + section {
+  margin-top: 40px;
+}
+
+/* ============================= */
+/* Activités / événements / cartes */
+/* ============================= */
+.activites {
+  margin-top: 40px;
+}
+
+.activites h2 {
+  margin-bottom: 24px;
+}
+
+.cartes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.carte {
+  background-color: var(--blanc);
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(22, 54, 122, 0.12);
+  flex: 1 1 280px;
+  max-width: 520px;
+}
+
+.carte p:last-child {
+  margin-bottom: 0;
+}
+
+.carte img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  background-color: var(--surface-soft);
+  margin-bottom: 18px;
+}
+
+/* ============================= */
+/* Carte verticale               */
+/* ============================= */
+.carte-verticale {
+  flex: 0 1 420px;
+  max-width: 420px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.carte-verticale .image-complete {
+  width: 100%;
+  height: 620px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  margin: 0 auto;
+}
+
+/* ============================= */
+/* Formulaire                    */
+/* ============================= */
+input,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 8px;
+  border: 1px solid var(--bleu-clair);
+  border-radius: 6px;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: var(--bleu-principal);
+  color: var(--blanc);
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--bleu-clair);
+}
+
+/* ============================= */
+/* Footer                        */
+/* ============================= */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: var(--bleu-principal);
+  color: var(--blanc);
+  margin-top: 40px;
+}
+
+footer nav {
+  margin-top: 10px;
+  display: block;
+}
+
+footer a {
+  color: var(--blanc);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer a:hover,
+footer a:focus-visible {
+  text-decoration: underline;
+}
+
+/* ============================= */
+/* Focus visible                 */
+/* ============================= */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--bleu-clair);
+  outline-offset: 3px;
+}
+
+/* ============================= */
+/* Responsive mobile             */
+/* ============================= */
+@media (max-width: 480px) {
+  header {
+    padding: 28px 16px 20px;
+  }
+
+  nav {
+    margin-top: 20px;
+  }
+
+  nav a {
+    font-size: 1rem;
+    margin: 0 6px;
+  }
+
+  main {
+    padding: 0 14px;
+  }
+
+  section {
+    padding: 18px;
+  }
+
+  .cartes {
+    gap: 18px;
+  }
+
+  .carte {
+    padding: 20px;
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+
+  .carte img {
+    height: 220px;
+  }
+
+ .titre-blason {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .logo-lys {
+    width: 34px;
+  }
+
+.carte-verticale {
+  flex: 0 1 420px;
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+  .carte-verticale .image-complete {
+    height: auto;
+    max-height: none;
+  }
+
+  figcaption {
+    font-size: 0.95rem;
+  }
+
+  p {
+    font-size: 1rem;
+  }
+
+  h3 {
+    font-size: 1.5rem;
+  }
+}
+
+.galerie-cartes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.titre-blason {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  flex-wrap: nowrap;
+}
+
+.titre-blason h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  color: var(--blanc);
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+.logo-lys {
+  width: 58px;
+  height: auto;
+  display: block;
+  border-radius: 0;
+  flex-shrink: 0;
+}
+
+.barre-compteur {
+  max-width: 900px;
+  margin: 18px auto 0;
+  padding: 0 20px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.compteur-visites {
+  color: var(--blanc);
+  font-size: 0.95rem;
+  font-weight: bold;
+  background-color: rgba(255, 255, 255, 0.12);
+  padding: 8px 12px;
+  border-radius: 6px;
+}
