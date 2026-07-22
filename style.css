@@ -422,3 +422,101 @@ textarea:focus-visible {
   padding: 8px 12px;
   border-radius: 6px;
 }
+
+.filtres-galerie {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.filtre {
+  background-color: #efe6d6;
+  color: #2f2419;
+  border: 1px solid #d5c3a5;
+  border-radius: 999px;
+  padding: 0.7rem 1.2rem;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.filtre:hover {
+  background-color: #e2d2b8;
+}
+
+.filtre.actif {
+  background-color: #2f4a92;
+  color: #ffffff;
+  border-color: #2f4a92;
+}
+
+.bloc-galerie {
+  display: none;
+}
+
+.bloc-galerie.actif {
+  display: block;
+}
+
+.filtres-galerie {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.filtre {
+  background-color: #efe6d6;
+  color: #2f2419;
+  border: 1px solid #d5c3a5;
+  border-radius: 999px;
+  padding: 0.7rem 1.2rem;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.filtre:hover {
+  background-color: #e2d2b8;
+}
+
+.filtre.actif {
+  background-color: #2f4a92;
+  color: white;
+  border-color: #2f4a92;
+}
+
+.bloc-galerie {
+  display: none;
+}
+
+.bloc-galerie.actif {
+  display: block;
+}
+
+.boutons-evenements {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.bouton-evenement {
+  display: inline-block;
+  background-color: #2f4a92;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.85rem 1.3rem;
+  border-radius: 999px;
+  font-weight: bold;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.bouton-evenement:hover,
+.bouton-evenement:focus-visible {
+  background-color: #21366d;
+  transform: translateY(-2px);
+}
